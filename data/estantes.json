@@ -1,0 +1,15 @@
+{
+  "andres": {
+    "id_estante": "andres",
+    "capacidad_max_kg": 8.0,
+    "libros_isbn": [
+      "978-0134685991",
+      "978-0735619671"
+    ]
+  },
+  "ciencia": {
+    "id_estante": "ciencia",
+    "capacidad_max_kg": 8.0,
+    "libros_isbn": []
+  }
+}

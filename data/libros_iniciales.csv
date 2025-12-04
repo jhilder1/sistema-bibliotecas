@@ -1,0 +1,34 @@
+ISBN,Titulo,Autor,Peso_kg,Valor_COP,Categoria,Stock
+978-0134685991,Effective Python,Brett Slatkin,0.65,135000,Programacion,7
+978-1718502703,Python Crash Course,Matt Wesdock,0.78,145000,Programacion,8
+978-0262033848,Introduction to Algorithms,Cormen,1.85,320000,Algoritmos,2
+978-0132350884,Clean Code,Robert Martin,0.71,168000,Buenas Practicas,6
+978-0321751044,The Pragmatic Programmer,Hunt & Thomas,0.68,155000,Ingenieria Software,4
+978-1119366440,Hands-On Machine Learning,Aurélien Géron,1.15,2850001,ML,3
+978-1617294433,Grokking Algorithms,Aditya Bhargava,0.58,112000,Algoritmos,10
+978-1449355739,Python Cookbook,Beazley & Jones,0.95,175000,Programacion,4
+978-0596009205,Head First Design Patterns,Freeman,1.2,165000,Patrones,5
+978-0134494166,Computer Systems: A Programmer's Perspective,Bryant,1.45,295000,Sistemas,2
+978-0201633610,Design Patterns,Gang of Four,0.98,210000,Patrones,3
+978-0735619671,Code Complete,Steve McConnell,1.1,195000,Buenas Practicas,4
+978-0262035616,Deep Learning,Goodfellow,1.95,380000,ML,1
+978-0465067107,"Gödel, Escher, Bach",Douglas Hofstadter,1.6,148000,Filosofia,3
+978-0262531965,Structure and Interpretation of Computer Programs,Abelson & Sussman,1.25,220000,Programacion,3
+978-0137081073,The C Programming Language,Kernighan & Ritchie,0.55,105000,C,7
+978-0131103627,"Compilers: Principles, Techniques, and Tools",Aho (Dragon Book),1.8,350000,Compiladores,2
+978-0262162098,Artificial Intelligence: A Modern Approach,Russell & Norvig,2.1,450000,IA,0
+978-0521880685,Reinforcement Learning,Sutton & Barto,1.3,310000,ML,2
+978-3836517300,The Complete Far Side,Gary Larson,9.5,850000,Arte,2
+978-0714843880,The Phaidon Atlas of Contemporary World Architecture,Phaidon Editors,10.0,920000,Arquitectura,0
+978-3829609222,SUMO (Taschen XXL),Helmut Newton,35.0,3800000,Fotografia,1
+978-3836527255,GOAT: Greatest of All Time (Muhammad Ali),Taschen,34.0,4200000,Biografia,1
+978-3836566858,Napoleon (Taschen Edition),Taschen,12.0,1100000,Historia,2
+978-0740748479,The Complete Calvin and Hobbes,Bill Watterson,10.0,790000,Comics,3
+978-3836510400,The Stanley Kubrick Archives (XXL),Taschen,9.5,950000,Cine,2
+978-3836505116,Leonardo da Vinci: Complete Paintings and Drawings (XXL),Taschen,9.0,1200000,Arte,1
+1231,tt,rw,1.0,23333,,1
+1,2,3,12.0,11,2,1
+21312312,2,3,12.0,11,2,99
+2131231222,qweqwe,luis,12.0,11000,,99
+3132,dadsa,dasd,43.0,123123,fte,4
+3,hjh,3,7.0,77878,43,44
